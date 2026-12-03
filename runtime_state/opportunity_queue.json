@@ -110,7 +110,7 @@
     },
     {
       "candidate_key": "jetbrains-extension_compatibility",
-      "evidence_count": 18,
+      "evidence_count": 19,
       "evidence_signal_keys": [
         "JetBrains/intellij-platform-gradle-plugin#2244",
         "JetBrains/intellij-platform-gradle-plugin#2250",
@@ -120,6 +120,7 @@
         "JetBrains/intellij-platform-gradle-plugin#2261",
         "JetBrains/intellij-platform-gradle-plugin#2277",
         "JetBrains/intellij-platform-gradle-plugin#2278",
+        "JetBrains/intellij-platform-gradle-plugin#2297",
         "youtrack:IDEA-15540",
         "youtrack:IDEA-199681",
         "youtrack:IDEA-312383",
@@ -140,6 +141,7 @@
         "https://github.com/JetBrains/intellij-platform-gradle-plugin/issues/2261",
         "https://github.com/JetBrains/intellij-platform-gradle-plugin/issues/2277",
         "https://github.com/JetBrains/intellij-platform-gradle-plugin/issues/2278",
+        "https://github.com/JetBrains/intellij-platform-gradle-plugin/issues/2297",
         "https://youtrack.jetbrains.com/issue/IDEA-15540",
         "https://youtrack.jetbrains.com/issue/IDEA-199681",
         "https://youtrack.jetbrains.com/issue/IDEA-312383",
