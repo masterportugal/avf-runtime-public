@@ -2,6 +2,26 @@
   "format_version": 1,
   "opportunities": [
     {
+      "candidate_key": "jetbrains-plugin-idea-py-61312-message-passing-interface",
+      "issue_id": "PY-61312",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Message Passing Interface",
+      "updated_ms": 1796351995057
+    },
+    {
+      "candidate_key": "jetbrains-plugin-idea-py-62527-add-enhanced-support-for-sqlalchemy-bound-attributes",
+      "issue_id": "PY-62527",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Add enhanced support for SQLAlchemy bound attributes.",
+      "updated_ms": 1796341577632
+    },
+    {
       "candidate_key": "jetbrains-plugin-idea-idea-113568-wsdl-visual-editor",
       "issue_id": "IDEA-113568",
       "owner_customer_recruitment_required": false,
