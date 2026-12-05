@@ -2,6 +2,16 @@
   "format_version": 1,
   "opportunities": [
     {
+      "candidate_key": "jetbrains-plugin-idea-ijpl-11588-support-direnv",
+      "issue_id": "IJPL-11588",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Support `direnv`",
+      "updated_ms": 1796475935982
+    },
+    {
       "candidate_key": "jetbrains-plugin-idea-py-61312-message-passing-interface",
       "issue_id": "PY-61312",
       "owner_customer_recruitment_required": false,
@@ -310,16 +320,6 @@
       "status": "READY_FOR_GAP_VALIDATION",
       "title": "Support for quicktemplate files",
       "updated_ms": 1789991961020
-    },
-    {
-      "candidate_key": "jetbrains-plugin-idea-ijpl-11588-support-direnv",
-      "issue_id": "IJPL-11588",
-      "owner_customer_recruitment_required": false,
-      "platform": "JetBrains Marketplace",
-      "required_out_of_pocket_usd": 0.0,
-      "status": "READY_FOR_GAP_VALIDATION",
-      "title": "Support `direnv`",
-      "updated_ms": 1789537194440
     },
     {
       "candidate_key": "jetbrains-plugin-idea-ijpl-64506-support-of-ansible-lsp",
