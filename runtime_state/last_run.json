@@ -14,7 +14,7 @@
   "owner_out_of_pocket_usd": 0,
   "promoted_opportunities": 11,
   "ready_for_research": 9,
-  "run_id": "2026-12-06T02:30:10.221969+00:00",
+  "run_id": "2026-12-06T18:54:18.456761+00:00",
   "signals_path": "runtime_state/signals.ndjson",
   "state_path": "runtime_state/github_discovery_state.json",
   "status": "PASS"
