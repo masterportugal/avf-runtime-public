@@ -2,6 +2,16 @@
   "format_version": 1,
   "opportunities": [
     {
+      "candidate_key": "jetbrains-plugin-idea-go-12084-support-gofumpt-formatting-rules-on-commit",
+      "issue_id": "GO-12084",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Support gofumpt formatting rules on commit",
+      "updated_ms": 1796687168954
+    },
+    {
       "candidate_key": "jetbrains-plugin-idea-ijpl-11588-support-direnv",
       "issue_id": "IJPL-11588",
       "owner_customer_recruitment_required": false,
@@ -410,16 +420,6 @@
       "status": "READY_FOR_GAP_VALIDATION",
       "title": "Export breakpoints",
       "updated_ms": 1785418664013
-    },
-    {
-      "candidate_key": "jetbrains-plugin-idea-go-12084-support-gofumpt-formatting-rules-on-commit",
-      "issue_id": "GO-12084",
-      "owner_customer_recruitment_required": false,
-      "platform": "JetBrains Marketplace",
-      "required_out_of_pocket_usd": 0.0,
-      "status": "READY_FOR_GAP_VALIDATION",
-      "title": "Support gofumpt formatting rules on commit",
-      "updated_ms": 1785249815841
     },
     {
       "candidate_key": "jetbrains-plugin-idea-ijpl-233573-project-view-add-context-menu-item-search-for-a-file-in-this-folder",
