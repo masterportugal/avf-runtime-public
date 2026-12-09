@@ -494,7 +494,7 @@
     },
     {
       "candidate_key": "woocommerce-extension_compatibility",
-      "evidence_count": 10,
+      "evidence_count": 11,
       "evidence_signal_keys": [
         "woocommerce/woocommerce#67318",
         "woocommerce/woocommerce#67319",
@@ -505,7 +505,8 @@
         "woocommerce/woocommerce#69448",
         "woocommerce/woocommerce#70468",
         "woocommerce/woocommerce#70978",
-        "woocommerce/woocommerce#71050"
+        "woocommerce/woocommerce#71050",
+        "woocommerce/woocommerce#72038"
       ],
       "evidence_urls": [
         "https://github.com/woocommerce/woocommerce/issues/67318",
@@ -517,7 +518,8 @@
         "https://github.com/woocommerce/woocommerce/issues/69448",
         "https://github.com/woocommerce/woocommerce/issues/70468",
         "https://github.com/woocommerce/woocommerce/issues/70978",
-        "https://github.com/woocommerce/woocommerce/issues/71050"
+        "https://github.com/woocommerce/woocommerce/issues/71050",
+        "https://github.com/woocommerce/woocommerce/issues/72038"
       ],
       "friction_family": "extension_compatibility",
       "owner_customer_recruitment_required": false,

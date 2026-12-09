@@ -9,7 +9,7 @@
       "required_out_of_pocket_usd": 0.0,
       "status": "READY_FOR_GAP_VALIDATION",
       "title": "Support gofumpt formatting rules on commit",
-      "updated_ms": 1796687168954
+      "updated_ms": 1796718440080
     },
     {
       "candidate_key": "jetbrains-plugin-idea-ijpl-11588-support-direnv",
