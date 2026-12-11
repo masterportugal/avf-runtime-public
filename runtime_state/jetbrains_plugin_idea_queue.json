@@ -2,6 +2,16 @@
   "format_version": 1,
   "opportunities": [
     {
+      "candidate_key": "jetbrains-plugin-idea-idea-170142-add-support-to-convert-properties-into-yaml-application-properties-app",
+      "issue_id": "IDEA-170142",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Add Support to convert .properties into .yaml (application.properties -> application.yaml etc)",
+      "updated_ms": 1796927052404
+    },
+    {
       "candidate_key": "jetbrains-plugin-idea-go-12084-support-gofumpt-formatting-rules-on-commit",
       "issue_id": "GO-12084",
       "owner_customer_recruitment_required": false,
@@ -620,16 +630,6 @@
       "status": "READY_FOR_GAP_VALIDATION",
       "title": "Copy with imports as text",
       "updated_ms": 1780070815057
-    },
-    {
-      "candidate_key": "jetbrains-plugin-idea-idea-170142-add-support-to-convert-properties-into-yaml-application-properties-app",
-      "issue_id": "IDEA-170142",
-      "owner_customer_recruitment_required": false,
-      "platform": "JetBrains Marketplace",
-      "required_out_of_pocket_usd": 0.0,
-      "status": "READY_FOR_GAP_VALIDATION",
-      "title": "Add Support to convert .properties into .yaml (application.properties -> application.yaml etc)",
-      "updated_ms": 1779965970966
     },
     {
       "candidate_key": "jetbrains-plugin-idea-ijpl-26792-group-editor-tabs-by-file-type-extension",
