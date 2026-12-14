@@ -172,7 +172,7 @@
     },
     {
       "candidate_key": "jetbrains-other_friction",
-      "evidence_count": 105,
+      "evidence_count": 107,
       "evidence_signal_keys": [
         "JetBrains/intellij-platform-gradle-plugin#2210",
         "JetBrains/intellij-platform-gradle-plugin#2218",
@@ -190,6 +190,7 @@
         "JetBrains/intellij-platform-gradle-plugin#2283",
         "JetBrains/intellij-platform-gradle-plugin#2287",
         "JetBrains/intellij-platform-gradle-plugin#2294",
+        "JetBrains/intellij-platform-gradle-plugin#2300",
         "youtrack:CPP-49349",
         "youtrack:CPP-7671",
         "youtrack:DBE-16186",
@@ -276,6 +277,7 @@
         "youtrack:PY-4536",
         "youtrack:PY-61312",
         "youtrack:PY-62527",
+        "youtrack:RUST-12877",
         "youtrack:TW-80336",
         "youtrack:TW-84799",
         "youtrack:VIM-13"
@@ -297,6 +299,7 @@
         "https://github.com/JetBrains/intellij-platform-gradle-plugin/issues/2283",
         "https://github.com/JetBrains/intellij-platform-gradle-plugin/issues/2287",
         "https://github.com/JetBrains/intellij-platform-gradle-plugin/issues/2294",
+        "https://github.com/JetBrains/intellij-platform-gradle-plugin/issues/2300",
         "https://youtrack.jetbrains.com/issue/CPP-49349",
         "https://youtrack.jetbrains.com/issue/CPP-7671",
         "https://youtrack.jetbrains.com/issue/DBE-16186",
@@ -383,6 +386,7 @@
         "https://youtrack.jetbrains.com/issue/PY-4536",
         "https://youtrack.jetbrains.com/issue/PY-61312",
         "https://youtrack.jetbrains.com/issue/PY-62527",
+        "https://youtrack.jetbrains.com/issue/RUST-12877",
         "https://youtrack.jetbrains.com/issue/TW-80336",
         "https://youtrack.jetbrains.com/issue/TW-84799",
         "https://youtrack.jetbrains.com/issue/VIM-13"
