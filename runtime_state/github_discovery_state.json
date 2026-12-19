@@ -3,7 +3,7 @@
   "states": [
     {
       "last_fingerprints": {},
-      "last_run_at": "2026-12-19T19:05:21.207284+00:00",
+      "last_run_at": "2026-12-19T22:02:00.014725+00:00",
       "seen_signal_keys": [],
       "spec_id": "atlassian-fsrt-friction-v1"
     },
@@ -40,7 +40,7 @@
         "JetBrains/intellij-platform-gradle-plugin#2307": "8d9e96b7e34b51a44f5cb08ae14c290a49d604de82378cc16c06d602c4dc051a",
         "JetBrains/intellij-platform-gradle-plugin#2308": "78f58ab88cd88a2bad7c77269371d865eae019be43a3d42f7033de753b36abd8"
       },
-      "last_run_at": "2026-12-19T19:05:21.207284+00:00",
+      "last_run_at": "2026-12-19T22:02:00.014725+00:00",
       "seen_signal_keys": [
         "JetBrains/intellij-platform-gradle-plugin#2199",
         "JetBrains/intellij-platform-gradle-plugin#2210",
@@ -80,7 +80,7 @@
         "JetBrains/intellij-platform-plugin-template#599": "02c417d6f3c6959136affa8f6e4f5e4afad8dde720e89efdc43bfc135b960517",
         "JetBrains/intellij-platform-plugin-template#600": "c2a633a50dd3ff10caa05e807fadf8cda763fd61ddcd07a7909a32e962f64285"
       },
-      "last_run_at": "2026-12-19T19:05:21.207284+00:00",
+      "last_run_at": "2026-12-19T22:02:00.014725+00:00",
       "seen_signal_keys": [
         "JetBrains/intellij-platform-plugin-template#599",
         "JetBrains/intellij-platform-plugin-template#600"
@@ -89,7 +89,7 @@
     },
     {
       "last_fingerprints": {},
-      "last_run_at": "2026-12-19T19:05:21.207284+00:00",
+      "last_run_at": "2026-12-19T22:02:00.014725+00:00",
       "seen_signal_keys": [],
       "spec_id": "jetbrains-plugin-verifier-friction-v1"
     },
@@ -102,7 +102,7 @@
         "woocommerce/woocommerce#68994": "3c058189dc97908c5c1acda473dcab6ce286192d2bdf0e97e61691f162381d58",
         "woocommerce/woocommerce#69448": "762b70febf3ea6885c7223629defa68feede4a5d51bb28b64d5a290331b1cd79"
       },
-      "last_run_at": "2026-12-19T19:05:21.207284+00:00",
+      "last_run_at": "2026-12-19T22:02:00.014725+00:00",
       "seen_signal_keys": [
         "woocommerce/woocommerce#67840",
         "woocommerce/woocommerce#68123",
@@ -165,7 +165,7 @@
         "woocommerce/woocommerce#72254": "c545d04b8a5bddfa5dd7ec3320074a55f5d76f04182f3a968559d717d35f55d3",
         "woocommerce/woocommerce#72351": "eb8f4f792685647285e3c1977a871c11a7021268873df5c5d01474400f865700"
       },
-      "last_run_at": "2026-12-19T19:05:21.207284+00:00",
+      "last_run_at": "2026-12-19T22:02:00.014725+00:00",
       "seen_signal_keys": [
         "woocommerce/woocommerce#67318",
         "woocommerce/woocommerce#67319",
