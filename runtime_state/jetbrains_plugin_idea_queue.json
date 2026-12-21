@@ -2,6 +2,16 @@
   "format_version": 1,
   "opportunities": [
     {
+      "candidate_key": "jetbrains-plugin-idea-ijpl-18288-contextual-language-file-reference-modifiers",
+      "issue_id": "IJPL-18288",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Contextual @Language(\"file-reference\") modifiers",
+      "updated_ms": 1797863309289
+    },
+    {
       "candidate_key": "jetbrains-plugin-idea-rust-12877-rust-analyzer",
       "issue_id": "RUST-12877",
       "owner_customer_recruitment_required": false,
@@ -900,16 +910,6 @@
       "status": "READY_FOR_GAP_VALIDATION",
       "title": "Add \"Copy variable name and value\" to debugger context menu",
       "updated_ms": 1773238377581
-    },
-    {
-      "candidate_key": "jetbrains-plugin-idea-ijpl-18288-contextual-language-file-reference-modifiers",
-      "issue_id": "IJPL-18288",
-      "owner_customer_recruitment_required": false,
-      "platform": "JetBrains Marketplace",
-      "required_out_of_pocket_usd": 0.0,
-      "status": "READY_FOR_GAP_VALIDATION",
-      "title": "Contextual @Language(\"file-reference\") modifiers",
-      "updated_ms": 1772170142092
     },
     {
       "candidate_key": "jetbrains-plugin-idea-ijpl-156574-customize-letters-for-generated-icons",
