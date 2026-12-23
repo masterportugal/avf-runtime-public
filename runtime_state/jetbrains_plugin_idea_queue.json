@@ -2,6 +2,16 @@
   "format_version": 1,
   "opportunities": [
     {
+      "candidate_key": "jetbrains-plugin-idea-ijpl-191776-enable-disable-inline-code-completion-action",
+      "issue_id": "IJPL-191776",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Enable/disable inline code completion action",
+      "updated_ms": 1797947458827
+    },
+    {
       "candidate_key": "jetbrains-plugin-idea-ijpl-18288-contextual-language-file-reference-modifiers",
       "issue_id": "IJPL-18288",
       "owner_customer_recruitment_required": false,
@@ -9,7 +19,7 @@
       "required_out_of_pocket_usd": 0.0,
       "status": "READY_FOR_GAP_VALIDATION",
       "title": "Contextual @Language(\"file-reference\") modifiers",
-      "updated_ms": 1797863309289
+      "updated_ms": 1797932891327
     },
     {
       "candidate_key": "jetbrains-plugin-idea-rust-12877-rust-analyzer",
@@ -1000,16 +1010,6 @@
       "status": "READY_FOR_GAP_VALIDATION",
       "title": "Highlight changed settings",
       "updated_ms": 1769155312506
-    },
-    {
-      "candidate_key": "jetbrains-plugin-idea-ijpl-191776-enable-disable-inline-code-completion-action",
-      "issue_id": "IJPL-191776",
-      "owner_customer_recruitment_required": false,
-      "platform": "JetBrains Marketplace",
-      "required_out_of_pocket_usd": 0.0,
-      "status": "READY_FOR_GAP_VALIDATION",
-      "title": "Enable/disable inline code completion action",
-      "updated_ms": 1768849257310
     },
     {
       "candidate_key": "jetbrains-plugin-idea-ijpl-177203-project-tree-icons-should-contain-more-info-about-contents-of-the-node",
