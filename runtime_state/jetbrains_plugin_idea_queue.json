@@ -2,6 +2,36 @@
   "format_version": 1,
   "opportunities": [
     {
+      "candidate_key": "jetbrains-plugin-idea-ijpl-54934-welcome-screen-sort-project-by-name",
+      "issue_id": "IJPL-54934",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Welcome screen: sort project by name",
+      "updated_ms": 1798195721303
+    },
+    {
+      "candidate_key": "jetbrains-plugin-idea-ijpl-39662-provide-a-way-to-configure-search-engine-for-search-with-google-action",
+      "issue_id": "IJPL-39662",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Provide a way to configure search engine for \"Search with Google\" action",
+      "updated_ms": 1798195308809
+    },
+    {
+      "candidate_key": "jetbrains-plugin-idea-ijpl-14235-add-option-to-assign-keyboard-shortcut-to-run-debug-configurations",
+      "issue_id": "IJPL-14235",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Add option to assign keyboard shortcut to Run/Debug configurations",
+      "updated_ms": 1798195291371
+    },
+    {
       "candidate_key": "jetbrains-plugin-idea-ijpl-191776-enable-disable-inline-code-completion-action",
       "issue_id": "IJPL-191776",
       "owner_customer_recruitment_required": false,
@@ -312,16 +342,6 @@
       "updated_ms": 1790219995152
     },
     {
-      "candidate_key": "jetbrains-plugin-idea-ijpl-14235-add-option-to-assign-keyboard-shortcut-to-run-debug-configurations",
-      "issue_id": "IJPL-14235",
-      "owner_customer_recruitment_required": false,
-      "platform": "JetBrains Marketplace",
-      "required_out_of_pocket_usd": 0.0,
-      "status": "READY_FOR_GAP_VALIDATION",
-      "title": "Add option to assign keyboard shortcut to Run/Debug configurations",
-      "updated_ms": 1790110660164
-    },
-    {
       "candidate_key": "jetbrains-plugin-idea-go-9136-improve-navigation-for-function-types-so-they-behave-similar-to-interf",
       "issue_id": "GO-9136",
       "owner_customer_recruitment_required": false,
@@ -620,16 +640,6 @@
       "status": "READY_FOR_GAP_VALIDATION",
       "title": "Use Selection For Find",
       "updated_ms": 1781762093217
-    },
-    {
-      "candidate_key": "jetbrains-plugin-idea-ijpl-39662-provide-a-way-to-configure-search-engine-for-search-with-google-action",
-      "issue_id": "IJPL-39662",
-      "owner_customer_recruitment_required": false,
-      "platform": "JetBrains Marketplace",
-      "required_out_of_pocket_usd": 0.0,
-      "status": "READY_FOR_GAP_VALIDATION",
-      "title": "Provide a way to configure search engine for \"Search with Google\" action",
-      "updated_ms": 1781761404179
     },
     {
       "candidate_key": "jetbrains-plugin-idea-ijpl-103062-supporting-the-nu-language",
