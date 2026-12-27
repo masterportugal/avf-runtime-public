@@ -176,7 +176,7 @@
     },
     {
       "candidate_key": "jetbrains-other_friction",
-      "evidence_count": 110,
+      "evidence_count": 111,
       "evidence_signal_keys": [
         "JetBrains/intellij-platform-gradle-plugin#2210",
         "JetBrains/intellij-platform-gradle-plugin#2218",
@@ -224,6 +224,7 @@
         "youtrack:IJPL-10808",
         "youtrack:IJPL-11588",
         "youtrack:IJPL-14235",
+        "youtrack:IJPL-149996",
         "youtrack:IJPL-156574",
         "youtrack:IJPL-156867",
         "youtrack:IJPL-158713",
@@ -336,6 +337,7 @@
         "https://youtrack.jetbrains.com/issue/IJPL-10808",
         "https://youtrack.jetbrains.com/issue/IJPL-11588",
         "https://youtrack.jetbrains.com/issue/IJPL-14235",
+        "https://youtrack.jetbrains.com/issue/IJPL-149996",
         "https://youtrack.jetbrains.com/issue/IJPL-156574",
         "https://youtrack.jetbrains.com/issue/IJPL-156867",
         "https://youtrack.jetbrains.com/issue/IJPL-158713",

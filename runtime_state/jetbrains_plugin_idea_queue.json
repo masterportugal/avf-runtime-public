@@ -2,6 +2,16 @@
   "format_version": 1,
   "opportunities": [
     {
+      "candidate_key": "jetbrains-plugin-idea-ijpl-149996-support-for-jq-lang",
+      "issue_id": "IJPL-149996",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Support for jq lang",
+      "updated_ms": 1798300947195
+    },
+    {
       "candidate_key": "jetbrains-plugin-idea-ijpl-54934-welcome-screen-sort-project-by-name",
       "issue_id": "IJPL-54934",
       "owner_customer_recruitment_required": false,
