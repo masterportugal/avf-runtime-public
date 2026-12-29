@@ -2,6 +2,16 @@
   "format_version": 1,
   "opportunities": [
     {
+      "candidate_key": "jetbrains-plugin-idea-ijpl-3756-navigable-notes-to-self",
+      "issue_id": "IJPL-3756",
+      "owner_customer_recruitment_required": false,
+      "platform": "JetBrains Marketplace",
+      "required_out_of_pocket_usd": 0.0,
+      "status": "READY_FOR_GAP_VALIDATION",
+      "title": "Navigable notes to self",
+      "updated_ms": 1798543781913
+    },
+    {
       "candidate_key": "jetbrains-plugin-idea-ijpl-149996-support-for-jq-lang",
       "issue_id": "IJPL-149996",
       "owner_customer_recruitment_required": false,
