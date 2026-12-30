@@ -560,7 +560,7 @@
     },
     {
       "candidate_key": "woocommerce-other_friction",
-      "evidence_count": 25,
+      "evidence_count": 26,
       "evidence_signal_keys": [
         "woocommerce/woocommerce#67499",
         "woocommerce/woocommerce#67667",
@@ -586,7 +586,8 @@
         "woocommerce/woocommerce#71859",
         "woocommerce/woocommerce#71957",
         "woocommerce/woocommerce#72192",
-        "woocommerce/woocommerce#72351"
+        "woocommerce/woocommerce#72351",
+        "woocommerce/woocommerce#72850"
       ],
       "evidence_urls": [
         "https://github.com/woocommerce/woocommerce/issues/67499",
@@ -613,7 +614,8 @@
         "https://github.com/woocommerce/woocommerce/issues/71859",
         "https://github.com/woocommerce/woocommerce/issues/71957",
         "https://github.com/woocommerce/woocommerce/issues/72192",
-        "https://github.com/woocommerce/woocommerce/issues/72351"
+        "https://github.com/woocommerce/woocommerce/issues/72351",
+        "https://github.com/woocommerce/woocommerce/issues/72850"
       ],
       "friction_family": "other_friction",
       "owner_customer_recruitment_required": false,

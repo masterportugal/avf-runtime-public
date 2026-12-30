@@ -3,7 +3,7 @@
   "states": [
     {
       "last_fingerprints": {},
-      "last_run_at": "2026-12-30T09:50:54.374168+00:00",
+      "last_run_at": "2026-12-30T17:20:37.928860+00:00",
       "seen_signal_keys": [],
       "spec_id": "atlassian-fsrt-friction-v1"
     },
@@ -42,7 +42,7 @@
         "JetBrains/intellij-platform-gradle-plugin#2309": "5ac5eb65317b1891eec58cdf67a6f5af5d6f2cebdf02607b78799037e6006336",
         "JetBrains/intellij-platform-gradle-plugin#2310": "ad6321263babdacdcab3446d33b160e089bd5b8ce4ba0715455473a5166cdf72"
       },
-      "last_run_at": "2026-12-30T09:50:54.374168+00:00",
+      "last_run_at": "2026-12-30T17:20:37.928860+00:00",
       "seen_signal_keys": [
         "JetBrains/intellij-platform-gradle-plugin#2199",
         "JetBrains/intellij-platform-gradle-plugin#2210",
@@ -84,7 +84,7 @@
         "JetBrains/intellij-platform-plugin-template#599": "02c417d6f3c6959136affa8f6e4f5e4afad8dde720e89efdc43bfc135b960517",
         "JetBrains/intellij-platform-plugin-template#600": "c2a633a50dd3ff10caa05e807fadf8cda763fd61ddcd07a7909a32e962f64285"
       },
-      "last_run_at": "2026-12-30T09:50:54.374168+00:00",
+      "last_run_at": "2026-12-30T17:20:37.928860+00:00",
       "seen_signal_keys": [
         "JetBrains/intellij-platform-plugin-template#599",
         "JetBrains/intellij-platform-plugin-template#600"
@@ -93,7 +93,7 @@
     },
     {
       "last_fingerprints": {},
-      "last_run_at": "2026-12-30T09:50:54.374168+00:00",
+      "last_run_at": "2026-12-30T17:20:37.928860+00:00",
       "seen_signal_keys": [],
       "spec_id": "jetbrains-plugin-verifier-friction-v1"
     },
@@ -106,7 +106,7 @@
         "woocommerce/woocommerce#68994": "3c058189dc97908c5c1acda473dcab6ce286192d2bdf0e97e61691f162381d58",
         "woocommerce/woocommerce#69448": "762b70febf3ea6885c7223629defa68feede4a5d51bb28b64d5a290331b1cd79"
       },
-      "last_run_at": "2026-12-30T09:50:54.374168+00:00",
+      "last_run_at": "2026-12-30T17:20:37.928860+00:00",
       "seen_signal_keys": [
         "woocommerce/woocommerce#67840",
         "woocommerce/woocommerce#68123",
@@ -154,7 +154,7 @@
         "woocommerce/woocommerce#70472": "8f59707778a6c24111ebc719d8c65aca597852458ece34a15e712b9c15eef451",
         "woocommerce/woocommerce#70475": "50ff71303afcf97244c03d5f8ddc74b3303c875c28a065d544cdda81f1e68c71",
         "woocommerce/woocommerce#70506": "7132a71cece8911ae2c1cacb3c5e5398b18d242c4cf06780f669288cea23fa75",
-        "woocommerce/woocommerce#70556": "d0ed80ac1f9c9bd539459483c0117b922b37a26b8a42e6d5abd379bee39eb5f9",
+        "woocommerce/woocommerce#70556": "e2200fedc2939ab28d35b23b00f15a7618fb45395c5ea2f40b48a680bf489e7f",
         "woocommerce/woocommerce#70789": "cf84e485c595506ce6096072c868cb6dd2efb4ad0c6d434857cf7f7d8640f606",
         "woocommerce/woocommerce#70970": "67d59f07197b1cf495542d317977f4a5f71021d910018b9fdc5f7c91fbf45508",
         "woocommerce/woocommerce#70978": "f58b6cb1944f091d7e4c701e855b4027ce3872f027e641db305f43ca704b1fca",
@@ -167,9 +167,10 @@
         "woocommerce/woocommerce#72038": "4681968d7e68cbbb47f920983ba5127b2aa9b37f74271543706e709c6c6804ef",
         "woocommerce/woocommerce#72192": "1dd7c9a9aad456b6f69c59bfdc4b63516ba68c9b339d5e1152461a77f2174e10",
         "woocommerce/woocommerce#72254": "53e23b8c65294248b02b66402442406878f70e2424bdcdd6e6a82590b76b9b8f",
-        "woocommerce/woocommerce#72351": "eb8f4f792685647285e3c1977a871c11a7021268873df5c5d01474400f865700"
+        "woocommerce/woocommerce#72351": "eb8f4f792685647285e3c1977a871c11a7021268873df5c5d01474400f865700",
+        "woocommerce/woocommerce#72850": "fce6dbf235f83e1129eaaae6961e004c1f798cc7156b0d6e97b65e8cae2da14e"
       },
-      "last_run_at": "2026-12-30T09:50:54.374168+00:00",
+      "last_run_at": "2026-12-30T17:20:37.928860+00:00",
       "seen_signal_keys": [
         "woocommerce/woocommerce#67318",
         "woocommerce/woocommerce#67319",
@@ -219,7 +220,8 @@
         "woocommerce/woocommerce#72038",
         "woocommerce/woocommerce#72192",
         "woocommerce/woocommerce#72254",
-        "woocommerce/woocommerce#72351"
+        "woocommerce/woocommerce#72351",
+        "woocommerce/woocommerce#72850"
       ],
       "spec_id": "woo-extension-compat-v2"
     }
